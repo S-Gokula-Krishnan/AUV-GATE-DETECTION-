@@ -1,0 +1,2 @@
+Version 1: Original YOLOv8n segmentation model package.
+This is the initial measurement runner. Its model weights match the updated version.

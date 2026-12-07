@@ -1,0 +1,20 @@
+YOLOv8n instance-segmentation model for Jetson Nano
+
+Classes (model output order)
+0: green gate
+1: red gate
+
+Deployment artifacts
+- gate_yolov8n_seg.onnx: static 1x3x640x640 input, ONNX opset 12; use this to build a TensorRT engine on the Jetson Nano.
+- gate_yolov8n_seg.pt: PyTorch fallback or re-export source.
+- ../gate_measure.py: segmentation, detection, and pixel-size measurement runner.
+- README_JETSON.md: Nano setup and example commands.
+
+Held-out test set: 194 images
+- Box mAP@50: 0.912
+- Box mAP@50-95: 0.862
+- Mask mAP@50: 0.818
+- Mask mAP@50-95: 0.647
+
+Important
+The TensorRT .engine file is not included. Build it on the Nano because TensorRT engines depend on the board's JetPack and TensorRT versions. Real-world dimensions need underwater camera calibration and a known object size or distance; pixel dimensions are available without calibration.

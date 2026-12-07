@@ -1,0 +1,52 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Large datasets and raw training images
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.mp4
+*.avi
+*.mov
+!runs/**/confusion_matrix*.png
+!runs/**/results.png
+!runs/**/F1_curve.png
+!runs/**/P_curve.png
+!runs/**/R_curve.png
+!runs/**/PR_curve.png
+
+# Training cache and temporary inference outputs
+*.cache
+runs/gate_seg/clipboard_image_check*/
+runs/gate_seg/single_image_check/
+runs/gate_seg/test_measurements/
+*.zip

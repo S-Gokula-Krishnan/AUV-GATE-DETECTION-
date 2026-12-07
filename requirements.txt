@@ -1,0 +1,7 @@
+# Core dependencies for local Flask web app and inference
+# Note: On Jetson Nano (JetPack 4.6.x), use the NVIDIA JetPack-compatible
+# PyTorch, TensorRT, and Ultralytics Docker image rather than blindly
+# installing the latest PyPI packages.
+flask>=3.0
+ultralytics
+opencv-python-headless

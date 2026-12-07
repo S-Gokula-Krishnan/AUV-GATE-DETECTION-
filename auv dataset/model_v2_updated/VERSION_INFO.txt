@@ -1,0 +1,5 @@
+Version 2: Updated YOLOv8n segmentation model package.
+Uses original-image-size masks, perimeter-ordered quadrilateral corners, and
+saves a perspective-rectified preview when all four gate corners are visible.
+The trained YOLO weights are the same as version 1. The preview is geometric
+image rectification, not a calibrated real-world measurement.
